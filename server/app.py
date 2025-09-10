@@ -13,6 +13,8 @@ from routes.favourites import favourites_bp
 from routes.chat import chat_bp
 from config import Config
 
+import utils.transport
+import utils.session
 migrate = Migrate()
 
 def create_app(config_class=Config):
